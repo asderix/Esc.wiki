@@ -2,9 +2,12 @@
 
 ## Roadmap
 ### Release 1.1.0
-* IR search for person- and organisation names
+* Handling of abbreviations with one letter (configurable).
 
 ### Release 1.2.0
+* IR search for person- and organisation names
+
+### Release 1.3.0
 * Address search: Search with an address block
 
 ## Release Notes
