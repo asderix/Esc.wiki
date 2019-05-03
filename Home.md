@@ -1,9 +1,6 @@
 # Welcome to the ESC wiki!
 
 ## Roadmap
-### Release 1.1.0
-* Handling of abbreviations with one letter (configurable).
-
 ### Release 1.2.0
 * IR search for person- and organisation names
 
@@ -11,6 +8,13 @@
 * Address search: Search with an address block
 
 ## Release Notes
+### Release 1.0.1
+This release includs the following changes:
+* Considers abbreviations with one letter (B. = Bernhard), configurable
+* Some new Thai and Englisch nicknames/shortnames
+* Documentation improvement (ScalaDoc)
+* New test cases for the new abbreviation feature
+
 ### Release 1.0.0
 The very first release. Including the following features:
 * Name normalization
