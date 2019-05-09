@@ -7,6 +7,9 @@
 ### Release 1.3.0
 * Address search: Search with an address block
 
+### Release 1.4.0
+# SimilarityProbability: Additional key figure for a hit, how accurate the algorithm is with regard to the calculated similarity. Value between 0 and 1 for the probability.
+
 ## Release Notes
 ### Release 1.0.1
 This release includs the following changes:
