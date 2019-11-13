@@ -2,17 +2,23 @@
 
 ## Roadmap
 ### Release 1.2.0
-* IR search for person- and organisation names
+* IR search for person- and organisation names.
 
 ### Release 1.3.0
-* Address search: Search with an address block
+* Address search: Search with an address block.
 
 ### Release 1.4.0
 * SimilarityProbability: Additional key figure for a hit, how accurate the algorithm is with regard to the calculated similarity. Value between 0 and 1 for the probability.
 
 ## Release Notes
+### Release 1.0.2
+This release includes the following changes:
+* Update to Scala 2.13.1 with code changes
+* Update lucene dependencies to 8.3.0
+
+## Release Notes
 ### Release 1.0.1
-This release includs the following changes:
+This release includes the following changes:
 * Considers abbreviations with one letter (B. = Bernhard), configurable
 * Some new Thai and Englisch nicknames/shortnames
 * Documentation improvement (ScalaDoc)
