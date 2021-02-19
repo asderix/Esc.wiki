@@ -19,7 +19,6 @@ This release includes the following changes:
 * Update to Scala 2.13.1 with code changes
 * Update lucene dependencies to 8.3.0
 
-## Release Notes
 ### Release 1.0.1
 This release includes the following changes:
 * Considers abbreviations with one letter (B. = Bernhard), configurable
