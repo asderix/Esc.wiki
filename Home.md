@@ -11,6 +11,9 @@
 * SimilarityProbability: Additional key figure for a hit, how accurate the algorithm is with regard to the calculated similarity. Value between 0 and 1 for the probability.
 
 ## Release Notes
+### Release 1.0.5
+This release just added the newest possible lucene dependency and Scala 2.13.12. Internally the assembly build configuration was updated.
+
 ### Release 1.0.4
 This release just added the newest possible lucene dependency and Scala 2.13.8.
 
