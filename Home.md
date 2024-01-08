@@ -1,13 +1,11 @@
 # Welcome to the ESC wiki!
 
 ## Roadmap
-### Release 1.1.0
-* IR search for person- and organisation names.
 
-### Release 1.2.0
+### Release 1.1.0
 * Address search: Search with an address block.
 
-### Release 1.3.0
+### Release 1.2.0
 * SimilarityProbability: Additional key figure for a hit, how accurate the algorithm is with regard to the calculated similarity. Value between 0 and 1 for the probability.
 
 ## Release Notes
