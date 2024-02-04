@@ -2,13 +2,19 @@
 
 ## Roadmap
 
-### Release 1.1.0
-* Address search: Search with an address block.
-
 ### Release 1.2.0
+* Upgrade to Scala 3.
+
+### Release 1.3.0
 * SimilarityProbability: Additional key figure for a hit, how accurate the algorithm is with regard to the calculated similarity. Value between 0 and 1 for the probability.
 
+### Release 1.4.0
+* New explain function. Explains how a match occurred.
+
 ## Release Notes
+### Release 1.1.0
+New address search. The new function findByAddress let's you search the indexed persons and entities with an address block.
+
 ### Release 1.0.5
 This release just added the newest possible lucene dependency and Scala 2.13.12. Internally the assembly build configuration was updated.
 
