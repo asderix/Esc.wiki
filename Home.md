@@ -2,14 +2,23 @@
 
 ## Roadmap
 
-### Release 1.2.0
+### Release 2.0.0
 * Upgrade to Scala 3.
 
-### Release 1.3.0
-* SimilarityProbability: Additional key figure for a hit, how accurate the algorithm is with regard to the calculated similarity. Value between 0 and 1 for the probability.
+### Release 2.1.0
+* New function to add own name pair similarity value.
 
-### Release 1.4.0
+### Release 2.1.1
+* Improvments by the country identification.
+
+### Release 2.1.2
+* Improvments by the search by address function.
+
+### Release 2.2.0
 * New explain function. Explains how a match occurred.
+
+### Release Undefined
+* SimilarityProbability: Additional key figure for a hit, how accurate the algorithm is with regard to the calculated similarity. Value between 0 and 1 for the probability. Maybe obsolete with the explain function in R 2.2.0.
 
 ## Release Notes
 ### Release 1.1.0
