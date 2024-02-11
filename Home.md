@@ -2,9 +2,6 @@
 
 ## Roadmap
 
-### Release 2.0.0
-* Upgrade to Scala 3.
-
 ### Release 2.1.0
 * New function to add own name pair similarity value.
 
@@ -21,6 +18,9 @@
 * SimilarityProbability: Additional key figure for a hit, how accurate the algorithm is with regard to the calculated similarity. Value between 0 and 1 for the probability. Maybe obsolete with the explain function in R 2.2.0.
 
 ## Release Notes
+### Release 2.0.0
+Upgrade to Scala 3.
+
 ### Release 1.1.0
 New address search. The new function findByAddress let's you search the indexed persons and entities with an address block.
 
