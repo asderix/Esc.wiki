@@ -2,16 +2,18 @@
 
 ## Roadmap
 
-### Release 2.1.0
-* New function to add own name pair similarity value.
-
-### Release 2.2.0
-* New explain function. Explains how a match occurred.
-
-### Release Undefined
-* SimilarityProbability: Additional key figure for a hit, how accurate the algorithm is with regard to the calculated similarity. Value between 0 and 1 for the probability. Maybe obsolete with the explain function in R 2.2.0.
+### Release 2.3.0
+* Update of the similarity database.
 
 ## Release Notes
+### Release 2.2.0
+* Extension of the index factory with methods that can be used to create or open an index with a Lucene directory. This allows you to use your own implementation of Directory via the index factory.
+* Upgrade to Scala 3.4.0.
+* Update the dependencies to the newest version.
+
+### Release 2.1.0
+* New function for adding own name similarities.
+
 ### Release 2.0.1
 Improvements:
 * Improving the recognition and matching of countries.
