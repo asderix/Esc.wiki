@@ -2,10 +2,16 @@
 
 ## Roadmap
 
-### Release 2.3.0
+### Release 2.5.0
 * Update of the similarity database.
 
 ## Release Notes
+### Release 2.4.0
+* Dependency updates.
+
+### Release 2.3.0
+* Dependency updates.
+
 ### Release 2.2.0
 * Extension of the index factory with methods that can be used to create or open an index with a Lucene directory. This allows you to use your own implementation of Directory via the index factory.
 * Upgrade to Scala 3.4.0.
