@@ -2,10 +2,15 @@
 
 ## Roadmap
 
-### Release 2.5.0
+### Release 2.6.0
 * Update of the similarity database.
 
 ## Release Notes
+### Release 2.5.0
+* Dependency updates.
+* Includes refactoring of Lucene API.
+* Includes refactoring of the Edit Distance implementation (:/ Operator is deprecated in Scala 3).
+
 ### Release 2.4.0
 * Dependency updates.
 
