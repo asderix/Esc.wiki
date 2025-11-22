@@ -2,10 +2,19 @@
 
 ## Roadmap
 
-### Release 2.6.0
+### Release 3.1.0
 * Update of the similarity database.
 
 ## Release Notes
+
+### Release 3.0.0
+* New feature transliterator.
+* Many smaller improvements.
+* Dependency updates.
+
+### Release 2.5.0
+* Dependency updates.
+
 ### Release 2.5.0
 * Dependency updates.
 * Includes refactoring of Lucene API.
