@@ -2,10 +2,13 @@
 
 ## Roadmap
 
-### Release 3.1.0
-* Update of the similarity database.
+### Release 3.2.0 - Coming soon
+* Insert a generic way to use an own external LLM API instead of the local LLM aproach included in 3.1.0.
 
 ## Release Notes
+### Release 3.1.0
+* This release introduce local LLM capabilities to transliterate complex scripts like chinese and arabic in a good way. Also provide experimental functions to explain and assess a match.
+* Further more some normalization rules are added.
 
 ### Release 3.0.0
 * New feature transliterator.
