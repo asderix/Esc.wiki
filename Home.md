@@ -2,10 +2,22 @@
 
 ## Roadmap
 
-### Release 3.2.0 - Coming soon
-* Insert a generic way to use an own external LLM API instead of the local LLM aproach included in 3.1.0.
+### Release 3.3.0 - Open
+* Follows.
 
 ## Release Notes
+### Release 3.2.0
+Comprehensive release. Includes the following:
+* New Gemini API client for LLM actions.
+* +8000 new entries in the similarity db.
+* +80 new test cases.
+* New edit distance implementation.
+* New and changed rules for text standardization.
+* Diverse fixes in Regex stuff.
+* Add full licenses and notices in accordance with Apache 2 requirements.
+* Update to Scala 3.8.1
+* Update dependencies.
+
 ### Release 3.1.0
 * This release introduce local LLM capabilities to transliterate complex scripts like chinese and arabic in a good way. Also provide experimental functions to explain and assess a match.
 * Further more some normalization rules are added.
