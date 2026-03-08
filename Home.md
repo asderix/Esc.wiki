@@ -2,10 +2,16 @@
 
 ## Roadmap
 
-### Release 3.3.0 - Open
+### Release 3.4.0 - Open
 * Follows.
 
 ## Release Notes
+### Release 3.3.0
+* Add new function to check if a string contains letters from more than one alphabet.
+* Add handling for special Whitespaces
+* Add new name similaritiy entries
+* Add new test cases
+
 ### Release 3.2.0
 Comprehensive release. Includes the following:
 * New Gemini API client for LLM actions.
