@@ -2,8 +2,8 @@
 
 ## Roadmap
 
-### Release 3.4.0 - Open
-* Follows.
+### Release 3.4.0 - Ceased
+* This software library is no longer being developed.
 
 ## Release Notes
 ### Release 3.3.0
